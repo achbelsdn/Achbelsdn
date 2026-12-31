@@ -3,7 +3,7 @@
 📧 Email me at *achbelsdn@gmail.com* for collaboration, projects, or anything else 😊
 
 - 🔭 *I'm Open To Work 
-- 🌱 *I'm currently learning:* Backend Development (Node.js / Express)
+- 🌱 *I'm currently learning:* Hacking (Cybersecurity / Pentesting)
 - 📫 *How to reach me:* achbelsdn@gmail.com
 - 😄 *Pronouns:* He/Him
 - ⚡ *Fun fact:* 99 little bugs in the code, take one down, patch it around, 127 little bugs in the code 🐛
